@@ -2,7 +2,7 @@
 
 MiaoCalendar is a desktop calendar for macOS, Windows and Linux. It brings schedules, Chinese lunar dates and weather into an adjustable desktop widget, with glass themes and an optional cat companion.
 
-[Website](https://desk4calendar.netlify.app) · [Downloads](https://github.com/benben-miao/MiaoCalendarApp/releases) · [License](./LICENSE)
+[Website](https://benben-miao.github.io/MiaoCalendarApp/) · [Downloads](https://github.com/benben-miao/MiaoCalendarApp/releases) · [License](./LICENSE)
 
 ## Features
 
@@ -88,14 +88,14 @@ npm run tauri icon -- src-tauri/app-icon.png
 
 ## Website, Web App, and GitHub Pages
 
-- **Public website ([`docs/`](./docs/)):** Static landing page, CSS, JavaScript, and screenshots (`00.png`–`09.png`). Used for GitHub Pages (`/docs` folder) and the default [`netlify.toml`](./netlify.toml) (`publish = "docs"`).
-- **Interactive web app ([`webapp/`](./webapp/)):** Browser build of MiaoCalendar with the `Split | Studio | Widget` live view, zoom, and drag controls. Rebuild after frontend changes with:
+- **Public website ([`docs/`](./docs/)):** Static landing page, CSS, JavaScript, and screenshots (`00.png`–`09.png`). Used for GitHub Pages (`/docs` folder).
+- **Interactive web app (`MiaoCalendarApp`):** Browser build of MiaoCalendar with the `Split | Studio | Widget` live view, zoom, and drag controls, hosted directly on GitHub Pages (`https://benben-miao.github.io/MiaoCalendarApp/`). Rebuild locally with:
 
 ```bash
 npm run build:webapp
 ```
 
-To check TypeScript and rebuild both the Tauri frontend (`dist/`, ignored by Git) and `webapp/` together:
+To check TypeScript and rebuild both the Tauri frontend (`dist/`, ignored by Git) and `../MiaoCalendarApp` together:
 
 ```bash
 npm run build:all
@@ -105,7 +105,7 @@ npm run build:all
 
 [Build and release MiaoCalendar](./.github/workflows/release.yml) checks the frontend and Rust code on pull requests. A manual workflow run builds Windows, universal macOS and Linux packages as workflow artifacts. Pushing a version tag builds the packages and attaches them to a **draft** GitHub Release.
 
-Before tagging, keep the versions in `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` and `src-tauri/tauri.conf.json` consistent. The tag must match the configured version, for example `v1.5.0`.
+Before tagging, keep the versions in `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` and `src-tauri/tauri.conf.json` consistent. The tag must match the configured version, for example `v1.6.0`.
 
 ## License
 
