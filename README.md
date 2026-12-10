@@ -103,9 +103,9 @@ npm run build:all
 
 ## GitHub Actions
 
-[Build and release MiaoCalendar](./.github/workflows/release.yml) checks the frontend and Rust code on pull requests. A manual workflow run builds Windows, universal macOS and Linux packages as workflow artifacts. Pushing a version tag builds the packages and attaches them to a **draft** GitHub Release.
+[Build and release MiaoCalendar](./.github/workflows/release.yml) checks the frontend and Rust code on pull requests, including a Windows build check. A manual workflow run builds Windows, universal macOS and Linux packages as workflow artifacts. Pushing a version tag builds the packages, syncs the web app, and publishes the installers to [MiaoCalendarApp Releases](https://github.com/benben-miao/MiaoCalendarApp/releases).
 
-Before tagging, keep the versions in `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` and `src-tauri/tauri.conf.json` consistent. The tag must match the configured version, for example `v1.6.0`.
+Before tagging, keep the versions in `package.json`, `package-lock.json`, `src-tauri/Cargo.toml`, `src-tauri/Cargo.lock` and `src-tauri/tauri.conf.json` consistent. The tag must match the configured version, for example `v1.8.0`.
 
 ## License
 
