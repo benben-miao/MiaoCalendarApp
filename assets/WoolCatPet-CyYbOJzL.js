@@ -1,4 +1,4 @@
-import{a as xl,M as vl,r as Ci,j as Gr}from"./index-B8eBF3vS.js";/**
+import{a as xl,M as vl,r as Ci,j as Gr}from"./index-Bq4a7t5h.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT

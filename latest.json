@@ -1,48 +1,48 @@
 {
-  "version": "1.8.0",
-  "tag": "v1.8.0",
-  "htmlUrl": "https://github.com/benben-miao/MiaoCalendarApp/releases/tag/v1.8.0",
-  "publishedAt": "2026-12-10T07:36:10.798Z",
+  "version": "1.9.0",
+  "tag": "v1.9.0",
+  "htmlUrl": "https://github.com/benben-miao/MiaoCalendarApp/releases/tag/v1.9.0",
+  "publishedAt": "2026-12-11T07:31:20Z",
   "assets": [
-    {
-      "name": "MiaoCalendar_1.8.0_universal.dmg",
-      "size": 9874813,
-      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.8.0/MiaoCalendar_1.8.0_universal.dmg"
-    },
-    {
-      "name": "MiaoCalendar_1.8.0_amd64.AppImage",
-      "size": 82283000,
-      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.8.0/MiaoCalendar_1.8.0_amd64.AppImage"
-    },
     {
       "name": "linuxdeploy-07333c6-x86_64.AppImage",
       "size": 19810808,
-      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.8.0/linuxdeploy-07333c6-x86_64.AppImage"
+      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.9.0/linuxdeploy-07333c6-x86_64.AppImage"
     },
     {
       "name": "linuxdeploy-plugin-appimage.AppImage",
       "size": 16529912,
-      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.8.0/linuxdeploy-plugin-appimage.AppImage"
+      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.9.0/linuxdeploy-plugin-appimage.AppImage"
     },
     {
-      "name": "MiaoCalendar_1.8.0_amd64.deb",
-      "size": 3784482,
-      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.8.0/MiaoCalendar_1.8.0_amd64.deb"
+      "name": "MiaoCalendar-1.9.0-1.x86_64.rpm",
+      "size": 3799505,
+      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.9.0/MiaoCalendar-1.9.0-1.x86_64.rpm"
     },
     {
-      "name": "MiaoCalendar-1.8.0-1.x86_64.rpm",
-      "size": 3789921,
-      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.8.0/MiaoCalendar-1.8.0-1.x86_64.rpm"
+      "name": "MiaoCalendar_1.9.0_amd64.AppImage",
+      "size": 82295288,
+      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.9.0/MiaoCalendar_1.9.0_amd64.AppImage"
     },
     {
-      "name": "MiaoCalendar_1.8.0_x64_en-US.msi",
-      "size": 3203072,
-      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.8.0/MiaoCalendar_1.8.0_x64_en-US.msi"
+      "name": "MiaoCalendar_1.9.0_amd64.deb",
+      "size": 3794574,
+      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.9.0/MiaoCalendar_1.9.0_amd64.deb"
     },
     {
-      "name": "MiaoCalendar_1.8.0_x64-setup.exe",
-      "size": 2381710,
-      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.8.0/MiaoCalendar_1.8.0_x64-setup.exe"
+      "name": "MiaoCalendar_1.9.0_universal.dmg",
+      "size": 9888782,
+      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.9.0/MiaoCalendar_1.9.0_universal.dmg"
+    },
+    {
+      "name": "MiaoCalendar_1.9.0_x64-setup.exe",
+      "size": 2386153,
+      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.9.0/MiaoCalendar_1.9.0_x64-setup.exe"
+    },
+    {
+      "name": "MiaoCalendar_1.9.0_x64_en-US.msi",
+      "size": 3207168,
+      "browser_download_url": "https://github.com/benben-miao/MiaoCalendarApp/releases/download/v1.9.0/MiaoCalendar_1.9.0_x64_en-US.msi"
     }
   ]
 }
